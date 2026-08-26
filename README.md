@@ -382,7 +382,7 @@ Update `app/dashboard/page.tsx` for custom dashboard content.
 
 - **Roles**: Edit `lib/rbac/types.ts`
 - **Permissions**: Edit `lib/rbac/types.ts`
-- **Route Protection**: Edit `middleware.ts`
+- **Route Protection**: Edit `proxy.ts`
 - **UI Guards**: Use components from `lib/rbac/hooks.ts`
 
 ## Deployment

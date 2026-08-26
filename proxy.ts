@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server"
 import type { NextRequest } from "next/server"
 import { jwtVerify } from "jose"
-import { canAccessRoute, hasAnyPermission } from "@/lib/rbac/utils"
+import { hasAnyPermission } from "@/lib/rbac/utils"
 import type { Role, Permission } from "@/lib/rbac/types"
 
 const JWT_SECRET = new TextEncoder().encode(
@@ -56,7 +56,7 @@ interface JWTPayload {
   exp: number
 }
 
-export async function middleware(request: NextRequest) {
+export async function proxy(request: NextRequest) {
   const token = request.cookies.get(COOKIE_NAME)?.value
   const { pathname } = request.nextUrl
 
